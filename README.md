@@ -61,3 +61,7 @@ Phoenix, AZ, **USA**
 [**ConFoo Montreal 2027**](https://confoo.ca/en/2027)  
 24-26 February 2027  
 Montreal, **Canada**
+
+[**CascadiaJS 2027**](https://cascadiajs.com/)  
+7-8 June 2027  
+Seattle, WA, **USA**
